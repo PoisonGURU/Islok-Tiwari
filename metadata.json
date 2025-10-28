@@ -1,0 +1,7 @@
+{
+  "name": "AI Resume Maker",
+  "description": "Create a professional resume in minutes with the help of AI. This tool guides you through sections for personal details, experience, education, and skills, offering AI-powered suggestions and voice-to-text to enhance your content.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
